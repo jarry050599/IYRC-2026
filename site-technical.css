@@ -93,7 +93,7 @@ body[data-page="technical"] .brand {
   font-family: var(--font-en);
   font-size: 12px;
   font-weight: 650;
-  letter-spacing: .13em;
+  letter-spacing: .02em;
 }
 body[data-page="technical"] .brand b { color: var(--tech-accent); }
 body[data-page="technical"] .brand-logo {
@@ -169,11 +169,11 @@ body[data-page="technical"] .sec-head .eyebrow {
   border: 0;
   border-radius: 0;
   font-family: var(--font-en);
-  font-size: 11px;
+  font-size: 12px;
   font-weight: 600;
-  letter-spacing: .13em;
+  letter-spacing: .02em;
   line-height: 1.6;
-  text-transform: uppercase;
+  text-transform: none;
   text-shadow: none;
 }
 body[data-page="technical"] .eyebrow::before { width: 22px; flex-basis: 22px; height: 1px; background: #93d5e3; box-shadow: none; }
@@ -342,9 +342,9 @@ body[data-page="technical"] .safety-head h3 { margin: 18px 0 0; font-family: var
 body[data-page="technical"] .safety-head h3.l-zh { letter-spacing: .01em; }
 body[data-page="technical"] .safety-head p { margin: 0; max-width: 580px; color: var(--tech-muted); font-family: var(--font-en); font-size: 15px; line-height: 1.85; }
 body[data-page="technical"] .safety-status { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 22px; }
-body[data-page="technical"] .safety-status > span { display: inline-flex; align-items: center; justify-content: center; min-height: 32px; padding: 6px 10px; border: 1px solid #e5eaf0; border-radius: 6px; background: #f8fafc; color: #64748b; font-family: var(--font-en); font-size: 10px; font-weight: 500; letter-spacing: .06em; line-height: 1.5; }
+body[data-page="technical"] .safety-status > span { display: inline-flex; align-items: center; justify-content: center; min-height: 32px; padding: 6px 10px; border: 1px solid #e5eaf0; border-radius: 6px; background: #f8fafc; color: #64748b; font-family: var(--font-en); font-size: 12px; font-weight: 500; letter-spacing: .06em; line-height: 1.5; }
 body[data-page="technical"] .safety-block .acc { margin-top: 0; }
-body[data-page="technical"] .safety-num { width: 30px; height: 30px; border-radius: 8px; color: var(--tech-accent); background: #edf9fc; font-family: var(--font-en); font-size: 11px; font-weight: 600; letter-spacing: .02em; }
+body[data-page="technical"] .safety-num { width: 30px; height: 30px; border-radius: 8px; color: var(--tech-accent); background: #edf9fc; font-family: var(--font-en); font-size: 12px; font-weight: 600; letter-spacing: .02em; }
 body[data-page="technical"] .safety-block .acc-head .t { gap: 16px; }
 body[data-page="technical"] .safety-note { padding: 18px 20px; margin-top: 22px; border: 1px solid #e8edf1; border-left: 2px solid #addbe7; border-radius: 10px; background: #f8fafc; color: #64748b; font-family: var(--font-en); font-size: 13px; line-height: 1.85; }
 
@@ -355,7 +355,7 @@ body[data-page="technical"] #roadmap .sec-head h2 { font-size: clamp(32px, 3.4vw
 body[data-page="technical"] .road { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; margin-top: 0; align-items: stretch; }
 body[data-page="technical"] .road-card { padding: 30px; border: 1px solid var(--tech-line); border-radius: var(--tech-radius); background: #fff; box-shadow: var(--tech-shadow); transition: transform 180ms ease, border-color 180ms ease, box-shadow 180ms ease; }
 body[data-page="technical"] .road-card:hover { border-color: #b7dfe8; transform: translateY(-2px); box-shadow: 0 6px 20px rgba(15, 23, 42, .045); }
-body[data-page="technical"] .road-card .n { color: var(--tech-accent); font-family: var(--font-en); font-size: 12px; font-weight: 600; letter-spacing: .08em; }
+body[data-page="technical"] .road-card .n { color: var(--tech-accent); font-family: var(--font-en); font-size: 12px; font-weight: 600; letter-spacing: .02em; }
 body[data-page="technical"] .road-card h3 { margin: 20px 0 0; font-family: var(--font-en); font-size: 20px; font-weight: 600; line-height: 1.5; letter-spacing: -.015em; }
 body[data-page="technical"] .road-list { gap: 16px; margin-top: 24px; }
 body[data-page="technical"] .road-list li { grid-template-columns: 14px minmax(0, 1fr); gap: 10px; font-size: 14px; font-weight: 400; line-height: 1.85; color: var(--tech-body); overflow-wrap: anywhere; }
@@ -372,7 +372,7 @@ body[data-page="technical"] .credit-list .b { color: #8da3b3; }
 body[data-page="technical"] .credit-list .r { color: #334155; font-weight: 500; }
 body[data-page="technical"] .credit-list [style*="white-space"] { white-space: normal !important; }
 body[data-page="technical"] .credit-note { color: #718096; font-family: var(--font-en); font-size: 12px; line-height: 1.8; }
-body[data-page="technical"] .foot { gap: 16px; padding-top: 24px; border-top-color: var(--tech-line); color: #64748b; font-family: var(--font-en); font-size: 11px; letter-spacing: .01em; }
+body[data-page="technical"] .foot { gap: 16px; padding-top: 24px; border-top-color: var(--tech-line); color: #64748b; font-family: var(--font-en); font-size: 12px; letter-spacing: .01em; }
 body[data-page="technical"] .foot .slogan { color: var(--tech-accent); }
 body[data-page="technical"] .modal { background: rgba(15, 23, 42, .32); backdrop-filter: none; }
 body[data-page="technical"] .modal-panel { width: min(700px, calc(100vw - 32px)); max-height: calc(100dvh - 40px); padding: 30px; border: 1px solid var(--tech-line); border-radius: 18px; background: #fff; box-shadow: 0 16px 56px rgba(15, 23, 42, .14); overflow-y: auto; }
@@ -420,11 +420,11 @@ body[data-page="technical"] .to-top { color: #475569; background: #fff; border: 
   body[data-page="technical"] .nav.stuck { min-height: 68px; }
   body[data-page="technical"] .nav-inner,
   body[data-page="technical"] .nav.stuck .nav-inner { width: calc(100% - 28px); min-height: 68px; gap: 8px; padding-block: 10px; }
-  body[data-page="technical"] .brand { gap: 7px; font-size: 10px; letter-spacing: .08em; }
+  body[data-page="technical"] .brand { gap: 7px; font-size: 12px; letter-spacing: .02em; }
   body[data-page="technical"] .brand-logo { width: 32px; height: 32px; border-radius: 7px; }
   body[data-page="technical"] .nav-right { gap: 6px; }
   body[data-page="technical"] .lang { padding: 2px; }
-  body[data-page="technical"] .lang button { min-height: 32px; padding-inline: 8px; font-size: 11px; }
+  body[data-page="technical"] .lang button { min-height: 32px; padding-inline: 8px; font-size: 12px; }
   body[data-page="technical"] .nav .btn { width: 40px; min-width: 40px; height: 42px; min-height: 42px; padding-inline: 10px; }
   body[data-page="technical"] .nav-toggle { width: 42px; height: 42px; }
   body[data-page="technical"] .nav-links { top: 100%; max-height: calc(100dvh - 68px); padding: 12px 20px 20px; grid-template-columns: minmax(0, 1fr); }

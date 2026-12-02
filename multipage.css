@@ -118,9 +118,9 @@ body[data-page] .sec-head .eyebrow {
   gap: 12px;
   color: #0b8fb0;
   font-size: 12px;
-  font-weight: 700;
-  letter-spacing: .14em;
-  text-transform: uppercase;
+  font-weight: 600;
+  letter-spacing: .02em;
+  text-transform: none;
 }
 
 body[data-page] .sec-head .eyebrow::before {
@@ -207,8 +207,8 @@ body[data-page] table {
 body[data-page] th {
   color: #32475b;
   font-size: 12px;
-  font-weight: 700;
-  letter-spacing: .08em;
+  font-weight: 600;
+  letter-spacing: .02em;
 }
 
 body[data-page] td {
@@ -528,9 +528,9 @@ body[data-page="experiments"] #experiments {
 
 .kpi .k {
   font-family: var(--mono);
-  font-size: 10.5px;
-  letter-spacing: .14em;
-  text-transform: uppercase;
+  font-size: 12px;
+  letter-spacing: .02em;
+  text-transform: none;
   color: #0b8fb0;
 }
 
@@ -605,9 +605,9 @@ body[data-page] .exp-block .sec-head h2.exp-h2.l-en {
 
 .exp-card .k {
   font-family: var(--mono);
-  font-size: 10.5px;
-  letter-spacing: .14em;
-  text-transform: uppercase;
+  font-size: 12px;
+  letter-spacing: .02em;
+  text-transform: none;
   color: #0b8fb0;
 }
 
@@ -646,9 +646,9 @@ body[data-page] .exp-block .sec-head h2.exp-h2.l-en {
 
 .exp-split > div > .eyebrow {
   font-family: var(--mono);
-  font-size: 11px;
+  font-size: 12px;
   letter-spacing: .16em;
-  text-transform: uppercase;
+  text-transform: none;
   color: #0b8fb0;
 }
 
@@ -705,7 +705,7 @@ body[data-page] .exp-block .sec-head h2.exp-h2.l-en {
 .fig-single figcaption {
   margin-top: 8px;
   font-family: var(--mono);
-  font-size: 11.5px;
+  font-size: 12px;
   letter-spacing: .06em;
   color: var(--fg-dim);
 }
@@ -757,24 +757,24 @@ body[data-page] .exp-block .sec-head h2.exp-h2.l-en {
 
 .chart-svg .lbl {
   fill: #637587;
-  font-size: 11px;
+  font-size: 12px;
 }
 
 .chart-svg .lbl-strong {
   fill: #0b1726;
-  font-size: 11.5px;
+  font-size: 12px;
   font-weight: 600;
 }
 
 .chart-svg .val {
   fill: #0b1726;
-  font-size: 10.5px;
+  font-size: 12px;
   font-weight: 600;
 }
 
 .chart-svg .val-light {
   fill: #fff;
-  font-size: 10.5px;
+  font-size: 12px;
   font-weight: 600;
 }
 
@@ -1056,9 +1056,9 @@ body[data-page="awards"] #awards {
 
 .award-slot-tag {
   font-family: var(--mono);
-  font-size: 10.5px;
+  font-size: 12px;
   letter-spacing: .16em;
-  text-transform: uppercase;
+  text-transform: none;
   color: #0b8fb0;
   border: 1px solid rgba(11, 143, 176, .4);
   border-radius: 4px;
@@ -1068,7 +1068,7 @@ body[data-page="awards"] #awards {
 
 .award-slot-file {
   font-family: var(--mono);
-  font-size: 11px;
+  font-size: 12px;
   color: #74859a;
 }
 
@@ -1081,9 +1081,9 @@ body[data-page="awards"] #awards {
 
 .award-meta {
   font-family: var(--mono);
-  font-size: 10.5px;
-  letter-spacing: .12em;
-  text-transform: uppercase;
+  font-size: 12px;
+  letter-spacing: .02em;
+  text-transform: none;
   color: #0b8fb0;
 }
 
@@ -1208,8 +1208,8 @@ body[data-page="awards"] #awards {
 
 .carousel-count {
   font-family: var(--mono);
-  font-size: 11.5px;
-  letter-spacing: .12em;
+  font-size: 12px;
+  letter-spacing: .02em;
   color: #637587;
   min-width: 52px;
 }

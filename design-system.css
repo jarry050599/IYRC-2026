@@ -78,7 +78,7 @@ body[data-page] main:focus { outline: none; }
 body[data-page] .nav,
 body[data-page] .nav.stuck { min-height: var(--page-nav-height); color: var(--fg); background: #fff; border-bottom: 1px solid var(--line-soft); box-shadow: none; backdrop-filter: none; -webkit-backdrop-filter: none; }
 body[data-page] .nav-inner { min-height: var(--page-nav-height); padding: 10px 0; gap: 32px; }
-body[data-page] .brand { gap: 10px; font: 650 14px/1 var(--sans); letter-spacing: .08em; }
+body[data-page] .brand { gap: 10px; font: 650 14px/1 var(--sans); letter-spacing: .02em; }
 body[data-page] .brand b { color: var(--fg); font-weight: inherit; }
 body[data-page] .brand-logo { width: 34px; height: 34px; border: 0; border-radius: 0; box-shadow: none; }
 body[data-page] .nav .nav-links,
@@ -120,7 +120,7 @@ body[data-page] :is(.icon-btn,.social,.modal-close,.photo-lightbox-close):hover 
 /* A real search vehicle anchors the hero; the existing copy remains intact. */
 body[data-page="home"] .hero { padding: 88px 0 48px; border: 0; background: #fff; }
 body[data-page="home"] .hero > .wrap { grid-template-columns: minmax(0,1fr) minmax(0,1fr); column-gap: 64px; row-gap: 0; align-items: start; }
-body[data-page="home"] .hero .eyebrow { margin-bottom: 20px; font-size: 12px; letter-spacing: .09em; line-height: 1.7; color: var(--fg-dim); max-width: 34ch; }
+body[data-page="home"] .hero .eyebrow { margin-bottom: 20px; font-size: 12px; letter-spacing: .02em; line-height: 1.7; color: var(--fg-dim); max-width: 34ch; }
 body[data-page="home"] .hero .hero-title { grid-column: 1; grid-row: 2; }
 body[data-page="home"] .hero .hero-title h1.l-zh { font-size: clamp(42px,4.6vw,64px); letter-spacing: -.035em; line-height: 1.18; white-space: normal; }
 body[data-page="home"] .hero .hero-title h1.l-en { font-size: clamp(38px,4.3vw,58px); letter-spacing: -.04em; line-height: 1.1; }
@@ -148,7 +148,7 @@ body[data-page="home"] .entry-row dd { font-size: 14px; }
 body[data-page] main > section,
 body[data-page]:not([data-page="home"]) main > section:first-child { padding-block: var(--space-section); background: #fff; border: 0; }
 body[data-page] .sec-head { max-width: 840px; margin-bottom: 48px; }
-body[data-page] .sec-head .eyebrow { font-size: 12px; line-height: 1.7; letter-spacing: .09em; color: var(--accent); }
+body[data-page] .sec-head .eyebrow { font-size: 12px; line-height: 1.7; letter-spacing: .02em; color: var(--accent); }
 body[data-page] .sec-head .eyebrow::before { content: none; }
 body[data-page] .sec-head :is(h1,h2,h1.l-zh,h1.l-en,h2.l-zh,h2.l-en) { margin-top: 16px; max-width: 100%; color: var(--fg); font: 650 clamp(32px,3.5vw,48px)/1.25 var(--sans); letter-spacing: -.025em; text-wrap: balance; }
 body[data-page] .sec-head .sec-note { max-width: 740px; margin-top: 24px; font-size: 18px; line-height: 1.8; }
@@ -436,7 +436,7 @@ body[data-page] .carousel-count { font-size: 14px; }
 }
 @media (max-width: 360px) {
   :root, html body[data-page] { --page-edge: 16px; }
-  body[data-page] .brand { font-size: 11px; gap: 4px; }
+  body[data-page] .brand { font-size: 12px; gap: 4px; }
   body[data-page] .brand-logo { width: 24px; height: 24px; }
 }
 @media (prefers-reduced-motion: reduce) {
